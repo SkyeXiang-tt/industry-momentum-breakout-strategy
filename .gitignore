@@ -1,0 +1,35 @@
+# 大型数据文件
+*.zip
+科创板_2023_2025/
+科创板_2026/
+创业板_2023_2025/
+创业板_2026/
+stock-etf-trading-data/
+stock-trading-data/
+stock-fin-data-xbx/
+stock-main-index-data/
+zhiyi_v41_tunable/
+
+# 策略输出
+strategy/output/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Qoder
+.qoder/
